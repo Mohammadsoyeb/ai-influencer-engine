@@ -8,4 +8,5 @@ scipy
 numpy
 f5-tts
 soundfile
+Pillow
 
