@@ -1,1 +1,11 @@
+google-genai
+python-dotenv
+diffusers
+transformers
+accelerate
+torch
+scipy
+numpy
+f5-tts
+soundfile
 
