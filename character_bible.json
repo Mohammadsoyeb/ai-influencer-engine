@@ -32,6 +32,6 @@
   "voice": {
     "master_voice_path": "assets/master_voice.wav",
     "vocal_characteristics": "Warm alto-mezzo female voice with a natural urban Indian accent, slight vocal fry at the end of sentences, audible natural breaths between phrases, dynamic pitch shifts for emphasis rather than flat AI narration.",
-    "reference_text": "Stop falling for half the career advice you see online—it makes zero sense when you're actually stuck in traffic at 9 PM. Here is what actually works."
+    "reference_text": "Stop falling for half the career advice you see online... like, it makes zero sense when you're actually stuck in traffic at 9 PM. Here is what actually works."
   }
 }
